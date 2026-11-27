@@ -34,7 +34,7 @@ https://www.figma.com/design/9B57ZxI7yIBbmaAAGRLwHS/CWS-PROJECT?node-id=0-1&t=Je
 
 
 LIVE WEBSITE LINK
-file:///Users/nyasa/Downloads/MY%20DIGITAL%20TRAVEL%20DIARY%20/index.html
+https://drive.google.com/drive/folders/1ppoETw06kq0jDzX_UQQpHsBCYFEZ2RPX?usp=sharing
 
 
 CREDITS 
@@ -44,7 +44,7 @@ Pexels – Free photos and videos.
 
 Pixabay – Free images, illustrations, and vectors.
 
-Freepik – Free photos, icons, and illustrations (some require attribution).
+Freepikhttps://drive.google.com/drive/folders/1ppoETw06kq0jDzX_UQQpHsBCYFEZ2RPX?usp=sharing – Free photos, icons, and illustrations (some require attribution).
 
 Burst by Shopify – Free stock photography.
 
